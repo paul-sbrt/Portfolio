@@ -12,3 +12,9 @@ Redirect 301 /power-platform.html /index.html
 Redirect 301 /suez-dashboard.html /projects/suez-dashboard.html
 Redirect 301 /mscd-application.html /projects/mscd-application.html
 Redirect 301 /video-game-sales-powerbi.html /projects/video-game-sales-powerbi.html
+# ============================================================
+# CV — remplacement 2026. L'ancien PDF (en ligne depuis dec. 2025)
+# peut etre reference ailleurs (LinkedIn, candidatures envoyees) :
+# on redirige l'ancienne URL vers la nouvelle plutot que de 404.
+# ============================================================
+Redirect 301 /images/CV-Paul-Sabourault-Microsoft-2025.pdf /images/CV-Paul-Sabourault-2026.pdf
