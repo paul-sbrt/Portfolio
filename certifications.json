@@ -1,5 +1,21 @@
 [
   {
+    "name": "AB-410 Intelligent Applications Builder Associate",
+    "issuer": "Microsoft",
+    "date": "2026",
+    "credentialUrl": "https://learn.microsoft.com/api/credentials/share/fr-fr/PaulSabourault-8053/1325D4416D9FBA6E?sharingId",
+    "skills": [
+      "Power Apps",
+      "Dataverse",
+      "Power Automate",
+      "Power Pages",
+      {
+        "fr": "IA & Copilot",
+        "en": "AI & Copilot"
+      }
+    ]
+  },
+  {
     "name": "Claude Code 101",
     "issuer": "Anthropic",
     "date": "2026",
