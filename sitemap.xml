@@ -37,6 +37,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://portfolio-sbrt.com/projects/gmao-maintenance.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://portfolio-sbrt.com/en/projects/gmao-maintenance.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://portfolio-sbrt.com/projects/video-game-sales-powerbi.html</loc>
     <priority>0.6</priority>
   </url>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GMAO Maintenance · Paul Sabourault</title>
+    <meta name="description" content="A maintenance management app (CMMS) on Power Platform, sold under the PowerFlows brand: technicians scan the machine and fill in their work order on a phone, the manager tracks breakdowns and time spent, and a Copilot assistant answers questions in Teams." />
+    <link rel="canonical" href="https://portfolio-sbrt.com/en/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="fr" href="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="en" href="https://portfolio-sbrt.com/en/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="x-default" href="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GMAO Maintenance · Paul Sabourault" />
+    <meta property="og:description" content="A maintenance management app (CMMS) on Power Platform, sold under the PowerFlows brand: technicians scan the machine and fill in their work order on a phone, the manager tracks breakdowns and time spent, and a Copilot assistant answers questions in Teams." />
+    <meta property="og:url" content="https://portfolio-sbrt.com/en/projects/gmao-maintenance.html" />
+    <meta property="og:image" content="https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp" />
+    <meta name="author" content="Paul Sabourault" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "GMAO Maintenance", "description": "A maintenance management app (CMMS) on Power Platform, sold under the PowerFlows brand: technicians scan the machine and fill in their work order on a phone, the manager tracks breakdowns and time spent, and a Copilot assistant answers questions in Teams.", "url": "https://portfolio-sbrt.com/en/projects/gmao-maintenance.html", "image": "https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp", "inLanguage": "en", "author": {"@type": "Person", "name": "Paul Sabourault", "url": "https://portfolio-sbrt.com/"}}</script>
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=JetBrains+Mono:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../style.css" />
+    <link rel="stylesheet" href="../../detail.css" />
+    <script src="https://kit.fontawesome.com/5d10eb0d43.js" defer crossorigin="anonymous"></script>
+    <script src="../../theme.js" defer></script>
+    <script src="../../i18n.js" defer></script>
+  </head>
+
+  <body data-detail data-i18n-base="../../" data-alt-fr="../../projects/gmao-maintenance.html" style="--brand:#4B6BFB;--brand2:#2A3BA8;--g2:#2A3BA8;--brand-ink:#3A53C4;--brand2-ink:#2A3BA8;">
+    <div class="dt-nav-shell">
+      <div class="container">
+        <div class="header-sticky">
+          <div class="nom">
+            <a href="../../index.html#header"><div class="nom-text"><span>P</span>aul <span>S</span>abourault</div></a>
+          </div>
+          <nav>
+            <ul id="sidemenu">
+              <li><a href="../../index.html#header">Home</a></li>
+              <li><a href="../../index.html#about">About</a></li>
+              <li><a href="../../index.html#projects">Projects</a></li>
+              <li><a href="../../index.html#contact">Contact</a></li>
+              <li class="nav-toggles">
+                <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Passer en français">
+                  <span class="lang-slider" aria-hidden="true"></span>
+                  <span class="lang-opt" data-lang="fr">FR</span>
+                  <span class="lang-opt" data-lang="en">EN</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème">
+                  <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                    <mask id="theme-moon-mask">
+                      <rect x="0" y="0" width="24" height="24" fill="#fff" />
+                      <circle class="theme-cut" cx="18" cy="7" r="6" fill="#000" />
+                    </mask>
+                    <circle class="theme-orb" cx="12" cy="12" r="6" fill="currentColor" mask="url(#theme-moon-mask)" />
+                    <g class="theme-rays" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                      <line x1="12" y1="1.6" x2="12" y2="4" /><line x1="12" y1="20" x2="12" y2="22.4" />
+                      <line x1="1.6" y1="12" x2="4" y2="12" /><line x1="20" y1="12" x2="22.4" y2="12" />
+                      <line x1="4.4" y1="4.4" x2="6.1" y2="6.1" /><line x1="17.9" y1="17.9" x2="19.6" y2="19.6" />
+                      <line x1="19.6" y1="4.4" x2="17.9" y2="6.1" /><line x1="6.1" y1="17.9" x2="4.4" y2="19.6" />
+                    </g>
+                  </svg>
+                </button>
+              </li>
+              <i class="fa-solid fa-xmark"></i>
+            </ul>
+            <i class="fa-solid fa-bars"></i>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <div class="dt-wrap"><a class="dt-topback" href="../../index.html#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a></div>
+    <header class="dt-hero dt-hero--web dt-wrap" id="detail-top">
+        <div class="dt-htext">
+          <p class="dt-eyebrow rv">Microsoft · 2026</p>
+          <h1 class="rv"><span class="dt-b">CMMS</span></h1>
+          <p class="dt-sub rv">Machine maintenance inside Microsoft 365</p>
+          <p class="dt-lead rv">The technician scans the machine, logs the work and attaches a photo. The manager sees breakdowns, time spent and what is waiting for approval. All on Dataverse, inside the client&#x27;s Microsoft 365.</p>
+          <div class="dt-meta rv"><a href="https://www.powerflows.fr/solutions/gmao-maintenance/" target="_blank" rel="noopener noreferrer">See the solution ↗</a></div>
+        </div>
+        <div class="dt-browser rv">
+          <div class="dt-browser-bar"><i></i><i></i><i></i><span class="dt-url">www.powerflows.fr/solutions/gmao-maintenance</span></div>
+          <div class="dt-browser-shot"><img class="dt-img" src="../../images/projects/gmao-maintenance/cover.webp" alt="GMAO Maintenance" loading="lazy" /><span class="dt-cap">GMAO Maintenance</span></div>
+        </div>
+      </header>
+
+    <section class="dt-band">
+      <div class="dt-wm" aria-hidden="true">C</div>
+      <div class="dt-wrap"><p class="dt-k rv">The idea</p><h2 class="rv">Maintenance, without the notebook or the spreadsheet.</h2></div>
+    </section>
+
+    <div class="dt-wrap"><section class="dt-why">
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">01</span> Why</p>
+      <p class="dt-prose dt-txt rv">In many workshops, maintenance lives in a notebook, phone calls and an Excel file kept by one person. There is no way to tell which machine breaks down most, or how much time goes into it. Market CMMS tools are billed per user, per month. I wanted one that installs at the client&#x27;s and is paid for once.</p>
+      <div class="dt-quote rv"><p class="dt-pullquote">“ It&#x27;s written in the notebook. Which one? ”</p></div>
+    </section></div>
+
+    <div class="dt-wrap"><section class="dt-how dt-how--web">
+      <div class="dt-how-media dt-how-media--img rv"><div class="dt-float"><img class="dt-img" src="../../images/projects/gmao-maintenance/process.webp" alt="The work order, filled in on site" loading="lazy" /><div class="dt-sweep"></div></div></div>
+      <div>
+        <p class="dt-sec-eyebrow rv"><span class="dt-num">02</span> The approach</p>
+        <div class="dt-choice rv"><h3><span>a.</span>In the field, on a phone</h3><p>A canvas app for technicians: scan the machine, see its history, fill in the work order (category, type, duration, parts, photo).</p></div>
+        <div class="dt-choice rv"><h3><span>b.</span>Oversight for the manager</h3><p>A model-driven app on Dataverse: work orders per machine, time spent per category, mean time to repair. Three security roles, each with its own screens and rights.</p></div>
+        <div class="dt-choice rv"><h3><span>c.</span>Useful automations</h3><p>An alert when a breakdown is reported, an approval in Teams for long interventions, and every morning the previous day&#x27;s report by email. AI Builder suggests the failure from the description.</p></div>
+        <div class="dt-choice rv"><h3><span>d.</span>An assistant in Teams</h3><p>As an option, a Copilot Studio agent answers questions about the work orders (“which machine broke down most?”) and gives procedures from the manuals.</p></div>
+      </div>
+    </section></div>
+
+
+    <section class="dt-statusband">
+      <div class="dt-wrap"><div class="dt-in rv"><span class="dt-lab">Where it stands</span><p>The CMMS is a finished product, sold under the PowerFlows brand. It is installed in a few days, paid for once, and relies on Power Apps Premium licences for Dataverse. The screenshots show demo data.</p></div></div>
+    </section>
+
+    <div class="dt-wrap"><section class="dt-gallery">
+      <p class="dt-sec-eyebrow rv">Gallery</p>
+      <div class="dt-gal dt-gal--full rv">
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../../images/projects/gmao-maintenance/gmao-01-accueil-scanner.webp" alt="Field app home and scan" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../../images/projects/gmao-maintenance/gmao-02-fiche-machine.webp" alt="Machine record and history" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../../images/projects/gmao-maintenance/terrain-pieces-utilisees.webp" alt="Parts used on a work order" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../../images/projects/gmao-maintenance/terrain-description-suggestion-defaillance.webp" alt="Description and failure suggestion" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../../images/projects/gmao-maintenance/gmao-04-validation-intervention-longue.webp" alt="Approving a long intervention in Teams" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../../images/projects/gmao-maintenance/pilotage-liste-interventions.webp" alt="Oversight: list of work orders" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../../images/projects/gmao-maintenance/gmao-07-assistant-teams.webp" alt="The assistant answers in Teams" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../../images/projects/gmao-maintenance/assistant-procedure-debourrage.webp" alt="A procedure taken from the manual" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--wide"><img class="dt-img" src="../../images/projects/gmao-maintenance/gmao-05-rapport-du-matin.webp" alt="The morning report, by email" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--wide"><img class="dt-img" src="../../images/projects/gmao-maintenance/assistant-bons-de-la-veille.webp" alt="The assistant lists yesterday&#x27;s work orders" loading="lazy" /><div class="dt-sweep"></div></div>
+      </div>
+    </section></div>
+
+      <div class="dt-wrap">
+      <div class="dt-stack rv">
+        <span class="dt-lab">Built with</span>
+        <div class="dt-chips"><span class="dt-chip">Power Apps</span><span class="dt-chip">Dataverse</span><span class="dt-chip">Power Automate</span><span class="dt-chip">AI Builder</span><span class="dt-chip">Copilot Studio</span><span class="dt-chip">Teams</span></div>
+      </div>
+        <div class="dt-end"><a class="dt-back" href="../../index.html#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a></div>
+      </div>
+
+      <footer>
+        <p>Copyright<i class="fa-regular fa-copyright"></i> Paul Sabourault</p>
+      </footer>
+    </main>
+
+    <script src="../../app.js" defer></script>
+    <script src="../../lightbox.js" defer></script>
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".rv");
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce || !("IntersectionObserver" in window)) {
+          els.forEach(function (el) { el.classList.add("in"); }); return;
+        }
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+        }, { threshold: 0.14 });
+        els.forEach(function (el, i) { el.style.transitionDelay = ((i % 5) * 0.06).toFixed(2) + "s"; io.observe(el); });
+        setTimeout(function () { els.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < (window.innerHeight || 0) && r.bottom > 0) el.classList.add("in"); }); }, 1800);
+      })();
+    </script>
+  </body>
+</html>

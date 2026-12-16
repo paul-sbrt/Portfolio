@@ -443,11 +443,11 @@
   },
   {
     "slug": "ticketing-it",
-    "title": "Ticketing IT",
+    "title": "Ticketing",
     "image": "./images/projects/ticketing-it/cover.webp",
     "summary": {
-      "fr": "Le produit Power Platform que j'ai construit : un système de ticketing IT intégré à Microsoft 365 (portail utilisateur, dashboard admin avec SLA, notifications Email + Teams, reporting Power BI). Sans nouvel outil à adopter.",
-      "en": "The Power Platform product I built: an IT ticketing system integrated with Microsoft 365 (user portal, admin dashboard with SLAs, Email + Teams notifications, Power BI reporting). No new tool to adopt."
+      "fr": "Un outil de ticketing que j'ai construit sur Power Platform et que je vends sous la marque PowerFlows : un portail pour faire sa demande, une appli d'administration avec délais par priorité, des notifications Teams et e-mail, un récap chaque matin. Installé dans le Microsoft 365 du client, sans abonnement.",
+      "en": "A ticketing tool I built on Power Platform and sell under the PowerFlows brand: a portal to file requests, an admin app with deadlines per priority, Teams and email notifications, a summary every morning. Installed in the client's Microsoft 365, with no subscription."
     },
     "hats": [
       "Microsoft"
@@ -455,8 +455,235 @@
     "tags": [
       "Power Apps",
       "Power Automate",
-      "Power BI",
       "SharePoint",
+      "Teams",
+      "Power BI"
+    ],
+    "type": {
+      "fr": "Solution Power Platform",
+      "en": "Power Platform solution"
+    },
+    "year": 2026,
+    "featured": true,
+    "openInSameTab": true,
+    "externalUrl": "https://www.powerflows.fr/solutions/ticketing/",
+    "detail": {
+      "tagline": {
+        "fr": "Toutes les demandes internes, au même endroit.",
+        "en": "Every internal request, in one place."
+      },
+      "highlight": {
+        "fr": "Ticketing",
+        "en": "Ticketing"
+      },
+      "heading": {
+        "fr": "Les demandes internes dans Microsoft 365",
+        "en": "Internal requests inside Microsoft 365"
+      },
+      "lead": {
+        "fr": "Informatique, services généraux, achats : chaque demande a un responsable, un délai et un statut. Un portail pour les demandeurs, une appli d'administration pour le support, des notifications dans Teams. Tout tourne dans le Microsoft 365 du client.",
+        "en": "IT, facilities, purchasing: every request has an owner, a deadline and a status. A portal for requesters, an admin app for the support team, notifications in Teams. Everything runs inside the client's Microsoft 365."
+      },
+      "status": {
+        "fr": "Ticketing est un produit fini, vendu sous la marque PowerFlows. Il s'installe en quelques jours chez le client, se paie une fois et fonctionne avec Microsoft 365 Business Basic, sans licence en plus. Les captures montrent des données de démonstration.",
+        "en": "Ticketing is a finished product, sold under the PowerFlows brand. It is installed at the client's in a few days, paid for once, and runs on Microsoft 365 Business Basic with no extra licence. The screenshots show demo data."
+      },
+      "impact": [],
+      "links": [
+        {
+          "label": {
+            "fr": "Voir la solution",
+            "en": "See the solution"
+          },
+          "url": "https://www.powerflows.fr/solutions/ticketing/"
+        }
+      ],
+      "quote": {
+        "fr": "Tu as vu mon mail ? Plus jamais.",
+        "en": "Did you see my email? Never again."
+      },
+      "why": {
+        "fr": "Dans beaucoup de PME, les demandes arrivent par mail, par Teams ou dans le couloir. Personne ne sait qui s'en occupe, rien n'est tracé, et tout le monde relance. Les outils du marché se paient par agent et par mois. Je voulais une solution qui s'installe dans le Microsoft 365 que l'entreprise a déjà, sans nouvel outil à apprendre ni abonnement.",
+        "en": "In many small companies, requests arrive by email, on Teams or in the corridor. Nobody knows who is handling what, nothing is tracked, and everyone chases. Market tools are billed per agent, per month. I wanted a solution that installs into the Microsoft 365 the company already has, with no new tool to learn and no subscription."
+      },
+      "approach": [
+        {
+          "title": {
+            "fr": "Deux applis, deux publics",
+            "en": "Two apps, two audiences"
+          },
+          "body": {
+            "fr": "Un portail Power Apps pour les demandeurs, sur ordinateur ou téléphone, et une appli d'administration pour le support : liste des tickets, détail, notes de l'équipe, historique.",
+            "en": "A Power Apps portal for requesters, on desktop or phone, and an admin app for the support team: ticket list, detail view, team notes, history."
+          }
+        },
+        {
+          "title": {
+            "fr": "Des délais qui se voient",
+            "en": "Deadlines you can see"
+          },
+          "body": {
+            "fr": "Chaque priorité a ses délais de réponse et de résolution, réglables dans l'appli. Le ticket affiche le temps restant, et les retards ressortent tout seuls.",
+            "en": "Each priority has its own response and resolution times, set in the app. The ticket shows the time left, and overdue tickets stand out on their own."
+          }
+        },
+        {
+          "title": {
+            "fr": "Prévenir au bon endroit",
+            "en": "Notify in the right place"
+          },
+          "body": {
+            "fr": "Des flux Power Automate envoient la bonne notification à la bonne personne, par e-mail et dans Teams. Chaque matin à 8 h 30, le support reçoit le récap des tickets ouverts.",
+            "en": "Power Automate flows send the right notification to the right person, by email and in Teams. Every morning at 8:30, the support team gets a summary of open tickets."
+          }
+        },
+        {
+          "title": {
+            "fr": "Tout reste chez le client",
+            "en": "Everything stays with the client"
+          },
+          "body": {
+            "fr": "Les données vivent dans des listes SharePoint du client, l'installation est scriptée. Les rapports Power BI (statuts, délais, catégories) sont une option.",
+            "en": "Data lives in the client's own SharePoint lists, and installation is scripted. Power BI reports (statuses, deadlines, categories) are an option."
+          }
+        }
+      ],
+      "outcomes": [],
+      "gallery": [
+        {
+          "src": "./images/projects/ticketing-it/ticketing-01-formulaire-demande.webp",
+          "caption": {
+            "fr": "Nouvelle demande, depuis le portail",
+            "en": "New request, from the portal"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/portail-accueil-mes-demandes.webp",
+          "caption": {
+            "fr": "Mes demandes en cours",
+            "en": "My open requests"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/portail-suivi-demande.webp",
+          "caption": {
+            "fr": "Suivi d'une demande, étape par étape",
+            "en": "Tracking a request, step by step"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/portail-mobile-nouvelle-demande.webp",
+          "caption": {
+            "fr": "Nouvelle demande, sur téléphone",
+            "en": "New request, on a phone"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/ticketing-it/admin-liste-tickets.webp",
+          "caption": {
+            "fr": "Liste des tickets, priorités et délais",
+            "en": "Ticket list, priorities and deadlines"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/ticketing-03-traitement-ticket.webp",
+          "caption": {
+            "fr": "Détail d'un ticket, notes et historique",
+            "en": "Ticket detail, notes and history"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/admin-categories.webp",
+          "caption": {
+            "fr": "Réglage des catégories",
+            "en": "Category settings"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/admin-equipe.webp",
+          "caption": {
+            "fr": "Équipe support",
+            "en": "Support team"
+          }
+        },
+        {
+          "src": "./images/projects/ticketing-it/ticketing-02-notification-ticket-attribue.webp",
+          "caption": {
+            "fr": "E-mail « Un ticket vous a été attribué »",
+            "en": "“A ticket was assigned to you” email"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/ticketing-it/notif-teams-nouveau-ticket.webp",
+          "caption": {
+            "fr": "Carte Teams « Nouveau ticket »",
+            "en": "“New ticket” Teams card"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/ticketing-it/notif-mail-recap-du-matin.webp",
+          "caption": {
+            "fr": "Le récap du matin, par e-mail",
+            "en": "The morning summary, by email"
+          },
+          "fit": "top"
+        },
+        {
+          "src": "./images/projects/ticketing-it/powerbi-statuts-et-priorites.webp",
+          "caption": {
+            "fr": "Power BI (option) : statuts et priorités",
+            "en": "Power BI (option): statuses and priorities"
+          },
+          "fit": "wide"
+        },
+        {
+          "src": "./images/projects/ticketing-it/powerbi-delais-par-priorite.webp",
+          "caption": {
+            "fr": "Power BI (option) : délais par priorité",
+            "en": "Power BI (option): deadlines by priority"
+          },
+          "fit": "wide"
+        },
+        {
+          "src": "./images/projects/ticketing-it/powerbi-categories.webp",
+          "caption": {
+            "fr": "Power BI (option) : catégories",
+            "en": "Power BI (option): categories"
+          },
+          "fit": "wide"
+        }
+      ],
+      "processImage": {
+        "src": "./images/projects/ticketing-it/process.webp",
+        "caption": {
+          "fr": "Réglage des délais de réponse et de résolution par priorité",
+          "en": "Response and resolution times per priority"
+        }
+      }
+    },
+    "brand": "#F07A4A",
+    "brand2": "#0A2463"
+  },
+  {
+    "slug": "gmao-maintenance",
+    "title": "GMAO Maintenance",
+    "image": "./images/projects/gmao-maintenance/cover.webp",
+    "summary": {
+      "fr": "Une GMAO sur Power Platform, vendue sous la marque PowerFlows : le technicien scanne la machine et saisit son bon d'intervention sur téléphone, le responsable pilote les pannes et les temps passés, et un assistant Copilot répond aux questions dans Teams.",
+      "en": "A maintenance management app (CMMS) on Power Platform, sold under the PowerFlows brand: technicians scan the machine and fill in their work order on a phone, the manager tracks breakdowns and time spent, and a Copilot assistant answers questions in Teams."
+    },
+    "hats": [
+      "Microsoft"
+    ],
+    "tags": [
+      "Power Apps",
+      "Dataverse",
+      "Power Automate",
+      "AI Builder",
+      "Copilot Studio",
       "Teams"
     ],
     "type": {
@@ -466,27 +693,27 @@
     "year": 2026,
     "featured": true,
     "openInSameTab": true,
-    "externalUrl": "https://www.powerflows.fr/solutions/ticketing-it",
+    "externalUrl": "https://www.powerflows.fr/solutions/gmao-maintenance/",
     "detail": {
       "tagline": {
-        "fr": "Le support IT, sans nouvel outil ni abonnement.",
-        "en": "IT support, with no new tool and no subscription."
+        "fr": "La maintenance, sans le cahier ni le tableur.",
+        "en": "Maintenance, without the notebook or the spreadsheet."
       },
       "highlight": {
-        "fr": "Ticketing IT",
-        "en": "Ticketing IT"
+        "fr": "GMAO",
+        "en": "CMMS"
       },
       "heading": {
-        "fr": "Le support IT dans Microsoft 365",
-        "en": "IT support inside Microsoft 365"
+        "fr": "La maintenance des machines dans Microsoft 365",
+        "en": "Machine maintenance inside Microsoft 365"
       },
       "lead": {
-        "fr": "Ticketing IT, c'est le support informatique simplifié : un portail où les utilisateurs créent une demande en 30 secondes, un tableau de bord complet côté admin, et un déploiement en une demi-journée. 100% dans Microsoft 365.",
-        "en": "Ticketing IT is IT support, simplified: a portal where users file a request in 30 seconds, a complete dashboard on the admin side, and deployment in half a day. 100% inside Microsoft 365."
+        "fr": "Le technicien scanne la machine, saisit son intervention et joint une photo. Le responsable voit les pannes, les temps passés et ce qui attend sa validation. Le tout sur Dataverse, dans le Microsoft 365 du client.",
+        "en": "The technician scans the machine, logs the work and attaches a photo. The manager sees breakdowns, time spent and what is waiting for approval. All on Dataverse, inside the client's Microsoft 365."
       },
       "status": {
-        "fr": "Ticketing IT est un produit abouti, déployable en une demi-journée, et commercialisé sous la marque PowerFlows. Une vraie alternative aux solutions du marché souvent coûteuses en abonnement : un achat unique, et la solution est à vous.",
-        "en": "Ticketing IT is a finished product, deployable in half a day, and sold under the PowerFlows brand. A real alternative to market solutions that often cost a fortune in subscriptions: a one-time purchase, and the solution is yours."
+        "fr": "La GMAO est un produit fini, vendu sous la marque PowerFlows. Elle s'installe en quelques jours, se paie une fois, et s'appuie sur des licences Power Apps Premium pour Dataverse. Les captures montrent des données de démonstration.",
+        "en": "The CMMS is a finished product, sold under the PowerFlows brand. It is installed in a few days, paid for once, and relies on Power Apps Premium licences for Dataverse. The screenshots show demo data."
       },
       "impact": [],
       "links": [
@@ -495,128 +722,149 @@
             "fr": "Voir la solution",
             "en": "See the solution"
           },
-          "url": "https://www.powerflows.fr/solutions/ticketing-it"
+          "url": "https://www.powerflows.fr/solutions/gmao-maintenance/"
         }
       ],
       "quote": {
-        "fr": "Votre support IT, enfin sous contrôle.",
-        "en": "Your IT support, finally under control."
+        "fr": "C'est noté dans le cahier. Lequel ?",
+        "en": "It's written in the notebook. Which one?"
       },
       "why": {
-        "fr": "Dans beaucoup d'entreprises, les demandes IT partent dans tous les sens : un email par-ci, un message Teams par-là, un coup de fil, quelqu'un qui passe au bureau. Résultat : des demandes qui se perdent, aucun historique, zéro visibilité sur ce qui bloque. Ticketing IT remet de l'ordre, sans imposer un nouvel outil à apprendre.",
-        "en": "In many companies, IT requests fly in every direction: an email here, a Teams message there, a phone call, someone stopping by the office. The result: lost requests, no history, zero visibility on what's stuck. Ticketing IT restores order, without forcing a new tool to learn."
+        "fr": "Dans beaucoup d'ateliers, la maintenance tient sur un cahier, des appels et un fichier Excel tenu par une seule personne. Impossible de dire quelle machine tombe le plus en panne, ni combien de temps on y passe. Les GMAO du marché se paient par utilisateur et par mois. Je voulais une GMAO qui s'installe chez le client et se paie une fois.",
+        "en": "In many workshops, maintenance lives in a notebook, phone calls and an Excel file kept by one person. There is no way to tell which machine breaks down most, or how much time goes into it. Market CMMS tools are billed per user, per month. I wanted one that installs at the client's and is paid for once."
       },
       "approach": [
         {
           "title": {
-            "fr": "Simple pour l'utilisateur",
-            "en": "Simple for the user"
+            "fr": "Sur le terrain, au téléphone",
+            "en": "In the field, on a phone"
           },
           "body": {
-            "fr": "Un portail à trois champs, une demande créée en 30 secondes, avec suivi du statut et historique. Pas de formation nécessaire.",
-            "en": "A three-field portal, a request filed in 30 seconds, with status tracking and history. No training needed."
+            "fr": "Une appli canvas pour les techniciens : scan de la machine, fiche avec son historique, bon d'intervention (catégorie, type, durée, pièces, photo).",
+            "en": "A canvas app for technicians: scan the machine, see its history, fill in the work order (category, type, duration, parts, photo)."
           }
         },
         {
           "title": {
-            "fr": "Complet pour l'admin",
-            "en": "Complete for the admin"
+            "fr": "Le pilotage pour le responsable",
+            "en": "Oversight for the manager"
           },
           "body": {
-            "fr": "Un tableau de bord avec KPI, SLA en temps réel, gestion des rôles, catégories et équipes, administrable depuis l'application.",
-            "en": "A dashboard with KPIs, real-time SLAs, role management, categories and teams, all administered from the app."
+            "fr": "Une appli model-driven sur Dataverse : interventions par machine, temps passé par catégorie, temps moyen de réparation. Trois rôles de sécurité, chacun ses écrans et ses droits.",
+            "en": "A model-driven app on Dataverse: work orders per machine, time spent per category, mean time to repair. Three security roles, each with its own screens and rights."
           }
         },
         {
           "title": {
-            "fr": "Automatisé",
-            "en": "Automated"
+            "fr": "Des automatisations utiles",
+            "en": "Useful automations"
           },
           "body": {
-            "fr": "Notifications par email et Teams à chaque étape, récapitulatif quotidien. Rien ne passe à la trappe.",
-            "en": "Email and Teams notifications at every step, a daily summary. Nothing slips through the cracks."
+            "fr": "Une alerte quand une panne est signalée, une approbation dans Teams pour les interventions longues, et chaque matin le rapport de la veille par e-mail. AI Builder suggère la défaillance à partir de la description.",
+            "en": "An alert when a breakdown is reported, an approval in Teams for long interventions, and every morning the previous day's report by email. AI Builder suggests the failure from the description."
           }
         },
         {
           "title": {
-            "fr": "100% Microsoft 365",
-            "en": "100% Microsoft 365"
+            "fr": "Un assistant dans Teams",
+            "en": "An assistant in Teams"
           },
           "body": {
-            "fr": "Construit sur SharePoint, Power Apps, Power Automate, Power BI et Teams. Les données restent chez le client, en France.",
-            "en": "Built on SharePoint, Power Apps, Power Automate, Power BI and Teams. The data stays with the client, in France."
+            "fr": "En option, un agent Copilot Studio répond aux questions sur les interventions (« quelle machine a eu le plus de pannes ? ») et donne les procédures à partir des notices.",
+            "en": "As an option, a Copilot Studio agent answers questions about the work orders (“which machine broke down most?”) and gives procedures from the manuals."
           }
         }
       ],
       "outcomes": [],
       "gallery": [
         {
-          "src": "./images/projects/ticketing-it/gallery-1.webp",
+          "src": "./images/projects/gmao-maintenance/gmao-01-accueil-scanner.webp",
           "caption": {
-            "fr": "Portail utilisateur",
-            "en": "User portal"
+            "fr": "Accueil de l'appli terrain et scan",
+            "en": "Field app home and scan"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/gmao-maintenance/gmao-02-fiche-machine.webp",
+          "caption": {
+            "fr": "Fiche machine et historique",
+            "en": "Machine record and history"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/gmao-maintenance/terrain-pieces-utilisees.webp",
+          "caption": {
+            "fr": "Pièces utilisées sur un bon",
+            "en": "Parts used on a work order"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/gmao-maintenance/terrain-description-suggestion-defaillance.webp",
+          "caption": {
+            "fr": "Description et suggestion de défaillance",
+            "en": "Description and failure suggestion"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/gmao-maintenance/gmao-04-validation-intervention-longue.webp",
+          "caption": {
+            "fr": "Validation d'une intervention longue dans Teams",
+            "en": "Approving a long intervention in Teams"
+          },
+          "fit": "contain"
+        },
+        {
+          "src": "./images/projects/gmao-maintenance/pilotage-liste-interventions.webp",
+          "caption": {
+            "fr": "Pilotage : liste des interventions",
+            "en": "Oversight: list of work orders"
           }
         },
         {
-          "src": "./images/projects/ticketing-it/gallery-2.webp",
+          "src": "./images/projects/gmao-maintenance/gmao-07-assistant-teams.webp",
           "caption": {
-            "fr": "Création d un ticket",
-            "en": "Ticket creation"
+            "fr": "L'assistant répond dans Teams",
+            "en": "The assistant answers in Teams"
           }
         },
         {
-          "src": "./images/projects/ticketing-it/gallery-3.webp",
+          "src": "./images/projects/gmao-maintenance/assistant-procedure-debourrage.webp",
           "caption": {
-            "fr": "Gestion d un ticket",
-            "en": "Ticket management"
+            "fr": "Une procédure tirée de la notice",
+            "en": "A procedure taken from the manual"
           }
         },
         {
-          "src": "./images/projects/ticketing-it/gallery-5.webp",
+          "src": "./images/projects/gmao-maintenance/gmao-05-rapport-du-matin.webp",
           "caption": {
-            "fr": "Notification email",
-            "en": "Email notification"
-          }
+            "fr": "Le rapport du matin, par e-mail",
+            "en": "The morning report, by email"
+          },
+          "fit": "wide"
         },
         {
-          "src": "./images/projects/ticketing-it/gallery-6.webp",
+          "src": "./images/projects/gmao-maintenance/assistant-bons-de-la-veille.webp",
           "caption": {
-            "fr": "Dashboard Power BI",
-            "en": "Power BI dashboard"
-          }
-        },
-        {
-          "src": "./images/projects/ticketing-it/gallery-7.webp",
-          "caption": {
-            "fr": "Analyse SLA (Power BI)",
-            "en": "SLA analysis (Power BI)"
-          }
-        },
-        {
-          "src": "./images/projects/ticketing-it/gallery-8.webp",
-          "caption": {
-            "fr": "Performance équipe (Power BI)",
-            "en": "Team performance (Power BI)"
-          }
-        },
-        {
-          "src": "./images/projects/ticketing-it/gallery-9.webp",
-          "caption": {
-            "fr": "Analyse par catégorie (Power BI)",
-            "en": "Category analysis (Power BI)"
-          }
+            "fr": "L'assistant liste les bons de la veille",
+            "en": "The assistant lists yesterday's work orders"
+          },
+          "fit": "wide"
         }
       ],
       "processImage": {
-        "src": "./images/projects/ticketing-it/process.webp",
+        "src": "./images/projects/gmao-maintenance/process.webp",
         "caption": {
-          "fr": "La configuration admin (SLA, catégories, équipes)",
-          "en": "Admin configuration (SLA, categories, teams)"
+          "fr": "Le bon d'intervention, saisi sur place",
+          "en": "The work order, filled in on site"
         }
       }
     },
-    "brand": "#F5822E",
-    "brand2": "#0A2463"
+    "brand": "#4B6BFB",
+    "brand2": "#2A3BA8"
   },
   {
     "slug": "video-game-sales-powerbi",
@@ -1063,8 +1311,8 @@
     "title": "Solutions Microsoft",
     "image": "./images/projects/powerflows/cover.webp",
     "summary": {
-      "fr": "PowerFlows mon site vitrine qui vend des solutions Power Platform aux PME : apps métier, automatisations et dashboards intégrés à Microsoft 365. Construit en Next.js.",
-      "en": "PowerFlows my showcase site selling Power Platform solutions to SMBs: business apps, automations and dashboards integrated with Microsoft 365. Built with Next.js."
+      "fr": "PowerFlows, mon activité : des applications métier pour PME construites sur Microsoft 365 (Ticketing, GMAO, sur mesure), installées en quelques jours et payées une fois. Site vitrine en Next.js.",
+      "en": "PowerFlows, my business: business apps for small companies built on Microsoft 365 (Ticketing, CMMS, custom work), installed in a few days and paid for once. Showcase site built with Next.js."
     },
     "hats": [
       "Microsoft"

@@ -158,6 +158,11 @@
 [data-detail][data-kind="app"] .dt-device{aspect-ratio:9/19.5;height:min(68vh,600px);width:auto;justify-self:center;align-self:center;background:#0a0809}
 [data-detail][data-kind="app"] .dt-device .dt-img{object-fit:contain}
 /* Galerie : tuiles portrait, image entière (contain), fond sombre pour un léger letterbox propre. */
+/* Galerie : options par capture (projects.json → gallery[].fit) */
+[data-detail] .dt-gal--full .dt-shot--contain .dt-img{object-fit:contain;padding:14px}
+[data-detail] .dt-gal--full .dt-shot--top .dt-img{object-position:top}
+[data-detail] .dt-gal--full .dt-shot--wide{grid-column:1/-1;aspect-ratio:auto}
+[data-detail] .dt-gal--full .dt-shot--wide .dt-img{position:static;height:auto}
 [data-detail][data-kind="app"] .dt-gal--full{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 [data-detail][data-kind="app"] .dt-gal--full .dt-shot{aspect-ratio:9/18;background:#0a0809}
 [data-detail][data-kind="app"] .dt-gal--full .dt-shot .dt-img{object-fit:contain}

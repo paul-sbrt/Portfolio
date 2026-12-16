@@ -283,7 +283,11 @@ def render_gallery(detail, base, lang, ui):
         for s in real:  # TOUTES les images (plus de plafond à 3)
             src = asset(s.get("src"), base)
             alt = esc(T(s.get("caption") or s.get("alt"), lang))
-            tiles.append(f'<div class="dt-shot"><img class="dt-img" src="{src}" alt="{alt}" loading="lazy" /><div class="dt-sweep"></div></div>')
+            # fit (optionnel) : "contain" = capture entière (téléphone, e-mail) ; "top" = recadrée
+            # sur le haut (image très haute) ; "wide" = bandeau pleine largeur (extrait Power BI).
+            fit = s.get("fit")
+            mod = f" dt-shot--{fit}" if fit in ("contain", "top", "wide") else ""
+            tiles.append(f'<div class="dt-shot{mod}"><img class="dt-img" src="{src}" alt="{alt}" loading="lazy" /><div class="dt-sweep"></div></div>')
         gal_class = "dt-gal dt-gal--full rv"  # grille adaptative au nombre
     else:
         to_come = esc(ui.get("detail.gallery", "Gallery"))

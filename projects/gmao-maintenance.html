@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (!t) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GMAO Maintenance · Paul Sabourault</title>
+    <meta name="description" content="Une GMAO sur Power Platform, vendue sous la marque PowerFlows : le technicien scanne la machine et saisit son bon d&#x27;intervention sur téléphone, le responsable pilote les pannes et les temps passés, et un assistant Copilot répond aux questions dans Teams." />
+    <link rel="canonical" href="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="fr" href="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="en" href="https://portfolio-sbrt.com/en/projects/gmao-maintenance.html" />
+    <link rel="alternate" hreflang="x-default" href="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GMAO Maintenance · Paul Sabourault" />
+    <meta property="og:description" content="Une GMAO sur Power Platform, vendue sous la marque PowerFlows : le technicien scanne la machine et saisit son bon d&#x27;intervention sur téléphone, le responsable pilote les pannes et les temps passés, et un assistant Copilot répond aux questions dans Teams." />
+    <meta property="og:url" content="https://portfolio-sbrt.com/projects/gmao-maintenance.html" />
+    <meta property="og:image" content="https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp" />
+    <meta name="author" content="Paul Sabourault" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "GMAO Maintenance", "description": "Une GMAO sur Power Platform, vendue sous la marque PowerFlows : le technicien scanne la machine et saisit son bon d'intervention sur téléphone, le responsable pilote les pannes et les temps passés, et un assistant Copilot répond aux questions dans Teams.", "url": "https://portfolio-sbrt.com/projects/gmao-maintenance.html", "image": "https://portfolio-sbrt.com/images/projects/gmao-maintenance/cover.webp", "inLanguage": "fr", "author": {"@type": "Person", "name": "Paul Sabourault", "url": "https://portfolio-sbrt.com/"}}</script>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=JetBrains+Mono:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../detail.css" />
+    <script src="https://kit.fontawesome.com/5d10eb0d43.js" defer crossorigin="anonymous"></script>
+    <script src="../theme.js" defer></script>
+    <script src="../i18n.js" defer></script>
+  </head>
+
+  <body data-detail data-i18n-base="../" data-alt-en="../en/projects/gmao-maintenance.html" style="--brand:#4B6BFB;--brand2:#2A3BA8;--g2:#2A3BA8;--brand-ink:#3A53C4;--brand2-ink:#2A3BA8;">
+    <div class="dt-nav-shell">
+      <div class="container">
+        <div class="header-sticky">
+          <div class="nom">
+            <a href="../index.html#header"><div class="nom-text"><span>P</span>aul <span>S</span>abourault</div></a>
+          </div>
+          <nav>
+            <ul id="sidemenu">
+              <li><a href="../index.html#header">Accueil</a></li>
+              <li><a href="../index.html#about">À propos</a></li>
+              <li><a href="../index.html#projects">Projets</a></li>
+              <li><a href="../index.html#contact">Contact</a></li>
+              <li class="nav-toggles">
+                <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch to English">
+                  <span class="lang-slider" aria-hidden="true"></span>
+                  <span class="lang-opt" data-lang="fr">FR</span>
+                  <span class="lang-opt" data-lang="en">EN</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème">
+                  <svg class="theme-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                    <mask id="theme-moon-mask">
+                      <rect x="0" y="0" width="24" height="24" fill="#fff" />
+                      <circle class="theme-cut" cx="18" cy="7" r="6" fill="#000" />
+                    </mask>
+                    <circle class="theme-orb" cx="12" cy="12" r="6" fill="currentColor" mask="url(#theme-moon-mask)" />
+                    <g class="theme-rays" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                      <line x1="12" y1="1.6" x2="12" y2="4" /><line x1="12" y1="20" x2="12" y2="22.4" />
+                      <line x1="1.6" y1="12" x2="4" y2="12" /><line x1="20" y1="12" x2="22.4" y2="12" />
+                      <line x1="4.4" y1="4.4" x2="6.1" y2="6.1" /><line x1="17.9" y1="17.9" x2="19.6" y2="19.6" />
+                      <line x1="19.6" y1="4.4" x2="17.9" y2="6.1" /><line x1="6.1" y1="17.9" x2="4.4" y2="19.6" />
+                    </g>
+                  </svg>
+                </button>
+              </li>
+              <i class="fa-solid fa-xmark"></i>
+            </ul>
+            <i class="fa-solid fa-bars"></i>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <div class="dt-wrap"><a class="dt-topback" href="../index.html#projects"><i class="fa-solid fa-arrow-left"></i> Tous les projets</a></div>
+    <header class="dt-hero dt-hero--web dt-wrap" id="detail-top">
+        <div class="dt-htext">
+          <p class="dt-eyebrow rv">Microsoft · 2026</p>
+          <h1 class="rv"><span class="dt-b">GMAO</span></h1>
+          <p class="dt-sub rv">La maintenance des machines dans Microsoft 365</p>
+          <p class="dt-lead rv">Le technicien scanne la machine, saisit son intervention et joint une photo. Le responsable voit les pannes, les temps passés et ce qui attend sa validation. Le tout sur Dataverse, dans le Microsoft 365 du client.</p>
+          <div class="dt-meta rv"><a href="https://www.powerflows.fr/solutions/gmao-maintenance/" target="_blank" rel="noopener noreferrer">Voir la solution ↗</a></div>
+        </div>
+        <div class="dt-browser rv">
+          <div class="dt-browser-bar"><i></i><i></i><i></i><span class="dt-url">www.powerflows.fr/solutions/gmao-maintenance</span></div>
+          <div class="dt-browser-shot"><img class="dt-img" src="../images/projects/gmao-maintenance/cover.webp" alt="GMAO Maintenance" loading="lazy" /><span class="dt-cap">GMAO Maintenance</span></div>
+        </div>
+      </header>
+
+    <section class="dt-band">
+      <div class="dt-wm" aria-hidden="true">G</div>
+      <div class="dt-wrap"><p class="dt-k rv">L&#x27;idée</p><h2 class="rv">La maintenance, sans le cahier ni le tableur.</h2></div>
+    </section>
+
+    <div class="dt-wrap"><section class="dt-why">
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">01</span> Le pourquoi</p>
+      <p class="dt-prose dt-txt rv">Dans beaucoup d&#x27;ateliers, la maintenance tient sur un cahier, des appels et un fichier Excel tenu par une seule personne. Impossible de dire quelle machine tombe le plus en panne, ni combien de temps on y passe. Les GMAO du marché se paient par utilisateur et par mois. Je voulais une GMAO qui s&#x27;installe chez le client et se paie une fois.</p>
+      <div class="dt-quote rv"><p class="dt-pullquote">“ C&#x27;est noté dans le cahier. Lequel ? ”</p></div>
+    </section></div>
+
+    <div class="dt-wrap"><section class="dt-how dt-how--web">
+      <div class="dt-how-media dt-how-media--img rv"><div class="dt-float"><img class="dt-img" src="../images/projects/gmao-maintenance/process.webp" alt="Le bon d&#x27;intervention, saisi sur place" loading="lazy" /><div class="dt-sweep"></div></div></div>
+      <div>
+        <p class="dt-sec-eyebrow rv"><span class="dt-num">02</span> La démarche</p>
+        <div class="dt-choice rv"><h3><span>a.</span>Sur le terrain, au téléphone</h3><p>Une appli canvas pour les techniciens : scan de la machine, fiche avec son historique, bon d&#x27;intervention (catégorie, type, durée, pièces, photo).</p></div>
+        <div class="dt-choice rv"><h3><span>b.</span>Le pilotage pour le responsable</h3><p>Une appli model-driven sur Dataverse : interventions par machine, temps passé par catégorie, temps moyen de réparation. Trois rôles de sécurité, chacun ses écrans et ses droits.</p></div>
+        <div class="dt-choice rv"><h3><span>c.</span>Des automatisations utiles</h3><p>Une alerte quand une panne est signalée, une approbation dans Teams pour les interventions longues, et chaque matin le rapport de la veille par e-mail. AI Builder suggère la défaillance à partir de la description.</p></div>
+        <div class="dt-choice rv"><h3><span>d.</span>Un assistant dans Teams</h3><p>En option, un agent Copilot Studio répond aux questions sur les interventions (« quelle machine a eu le plus de pannes ? ») et donne les procédures à partir des notices.</p></div>
+      </div>
+    </section></div>
+
+
+    <section class="dt-statusband">
+      <div class="dt-wrap"><div class="dt-in rv"><span class="dt-lab">Où ça en est</span><p>La GMAO est un produit fini, vendu sous la marque PowerFlows. Elle s&#x27;installe en quelques jours, se paie une fois, et s&#x27;appuie sur des licences Power Apps Premium pour Dataverse. Les captures montrent des données de démonstration.</p></div></div>
+    </section>
+
+    <div class="dt-wrap"><section class="dt-gallery">
+      <p class="dt-sec-eyebrow rv">Galerie</p>
+      <div class="dt-gal dt-gal--full rv">
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../images/projects/gmao-maintenance/gmao-01-accueil-scanner.webp" alt="Accueil de l&#x27;appli terrain et scan" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../images/projects/gmao-maintenance/gmao-02-fiche-machine.webp" alt="Fiche machine et historique" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../images/projects/gmao-maintenance/terrain-pieces-utilisees.webp" alt="Pièces utilisées sur un bon" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../images/projects/gmao-maintenance/terrain-description-suggestion-defaillance.webp" alt="Description et suggestion de défaillance" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--contain"><img class="dt-img" src="../images/projects/gmao-maintenance/gmao-04-validation-intervention-longue.webp" alt="Validation d&#x27;une intervention longue dans Teams" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../images/projects/gmao-maintenance/pilotage-liste-interventions.webp" alt="Pilotage : liste des interventions" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../images/projects/gmao-maintenance/gmao-07-assistant-teams.webp" alt="L&#x27;assistant répond dans Teams" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot"><img class="dt-img" src="../images/projects/gmao-maintenance/assistant-procedure-debourrage.webp" alt="Une procédure tirée de la notice" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--wide"><img class="dt-img" src="../images/projects/gmao-maintenance/gmao-05-rapport-du-matin.webp" alt="Le rapport du matin, par e-mail" loading="lazy" /><div class="dt-sweep"></div></div>
+        <div class="dt-shot dt-shot--wide"><img class="dt-img" src="../images/projects/gmao-maintenance/assistant-bons-de-la-veille.webp" alt="L&#x27;assistant liste les bons de la veille" loading="lazy" /><div class="dt-sweep"></div></div>
+      </div>
+    </section></div>
+
+      <div class="dt-wrap">
+      <div class="dt-stack rv">
+        <span class="dt-lab">Construit avec</span>
+        <div class="dt-chips"><span class="dt-chip">Power Apps</span><span class="dt-chip">Dataverse</span><span class="dt-chip">Power Automate</span><span class="dt-chip">AI Builder</span><span class="dt-chip">Copilot Studio</span><span class="dt-chip">Teams</span></div>
+      </div>
+        <div class="dt-end"><a class="dt-back" href="../index.html#projects"><i class="fa-solid fa-arrow-left"></i> Tous les projets</a></div>
+      </div>
+
+      <footer>
+        <p>Copyright<i class="fa-regular fa-copyright"></i> Paul Sabourault</p>
+      </footer>
+    </main>
+
+    <script src="../app.js" defer></script>
+    <script src="../lightbox.js" defer></script>
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".rv");
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduce || !("IntersectionObserver" in window)) {
+          els.forEach(function (el) { el.classList.add("in"); }); return;
+        }
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+        }, { threshold: 0.14 });
+        els.forEach(function (el, i) { el.style.transitionDelay = ((i % 5) * 0.06).toFixed(2) + "s"; io.observe(el); });
+        setTimeout(function () { els.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < (window.innerHeight || 0) && r.bottom > 0) el.classList.add("in"); }); }, 1800);
+      })();
+    </script>
+  </body>
+</html>
