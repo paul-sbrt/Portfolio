@@ -1042,7 +1042,8 @@
     "tags": [
       "Power Apps",
       "SharePoint",
-      "Power Automate"
+      "Power Automate",
+      "Dataverse"
     ],
     "type": {
       "fr": "Application métier",
@@ -1175,6 +1176,14 @@
           "fr": "Je peux présenter l'approche de gouvernance, les étapes d'automatisation et les patterns UX qui ont fait de MSCD un outil interne fiable.",
           "en": "I can walk you through the governance approach, automation steps and UX patterns that made MSCD a reliable internal tool."
         }
+      },
+      "seoTitle": {
+        "fr": "MSCD : application Power Apps de gestion des contrats",
+        "en": "MSCD: Power Apps Contract Management App"
+      },
+      "seoDescription": {
+        "fr": "Application Power Apps conçue chez Avanade pour suivre les contrats de la signature au suivi qualité : validations, alertes Power Automate, SharePoint et Dataverse.",
+        "en": "Power Apps application built at Avanade to track contracts from signature to quality follow-up: approval steps, Power Automate alerts, SharePoint and Dataverse."
       }
     },
     "brand": "#f7c948",
@@ -1300,6 +1309,14 @@
           "fr": "Je peux présenter le modèle de données, les KPI et les choix UX de ce projet, puis les adapter à un nouveau contexte.",
           "en": "I can walk you through the data model, KPIs and UX choices that made this project successful, then adapt them to your context."
         }
+      },
+      "seoTitle": {
+        "fr": "Dashboard Power BI SUEZ : suivi des certifications",
+        "en": "SUEZ Power BI Certification Dashboard"
+      },
+      "seoDescription": {
+        "fr": "Tableau de bord Power BI conçu chez Avanade pour SUEZ : suivi des certifications Power Platform par équipe, KPI, vues détaillées et vue mobile. Power Query et DAX.",
+        "en": "Power BI dashboard built at Avanade for SUEZ to track Power Platform certifications across teams, with clear KPIs, drill-down views and a mobile layout. Power Query and DAX."
       }
     },
     "brand": "#f7c948",

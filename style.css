@@ -2473,7 +2473,7 @@ html[lang="en"] .lang-opt[data-lang="en"] {
 }
 .foot-main {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
   gap: clamp(32px, 4vw, 48px);
   padding: clamp(48px, 7vw, 70px) 0 44px;
 }

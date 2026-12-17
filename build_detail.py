@@ -186,15 +186,20 @@ def render_band(detail, lang, ui):
 def render_why(detail, lang, ui):
     why = esc(T(detail.get("why", ""), lang))
     quote = esc(T(detail.get("quote", ""), lang))
+    label = esc(ui.get("detail.why", "Why"))
+    # Legacy schema (Microsoft cases): detail.context {heading, body} -> same section.
+    ctx = detail.get("context") or {}
+    if not why and not quote and isinstance(ctx, dict):
+        why = esc(T(ctx.get("body", ""), lang))
+        label = esc(T(ctx.get("heading", ""), lang)) or label
     if not why and not quote:
         return ""
-    label = esc(ui.get("detail.why", "Why"))
     prose = f'<p class="dt-prose dt-txt rv">{why}</p>' if why else ""
     quote_html = (f'<div class="dt-quote rv"><p class="dt-pullquote">“ {quote} ”</p></div>'
                   if quote else "")
     return f"""
     <div class="dt-wrap"><section class="dt-why">
-      <p class="dt-sec-eyebrow rv"><span class="dt-num">01</span> {label}</p>
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">§NUM§</span> {label}</p>
       {prose}
       {quote_html}
     </section></div>"""
@@ -212,7 +217,7 @@ def render_approach(detail, lang, ui, base, is_app):
         b = esc(T(ch.get("body"), lang))
         rows.append(f'<div class="dt-choice rv"><h3><span>{letters[i]}.</span>{t}</h3><p>{b}</p></div>')
     choices = "\n        ".join(rows)
-    text_col = (f'<div>\n        <p class="dt-sec-eyebrow rv"><span class="dt-num">02</span> '
+    text_col = (f'<div>\n        <p class="dt-sec-eyebrow rv"><span class="dt-num">§NUM§</span> '
                 f'{label}</p>\n        {choices}\n      </div>')
 
     # Process image (conditional) — a real "behind-the-scenes" capture. The lightbox
@@ -256,7 +261,7 @@ def render_result(detail, lang, ui):
     items = "\n        ".join(feats)
     return f"""
     <div class="dt-wrap"><section class="dt-result">
-      <p class="dt-sec-eyebrow rv"><span class="dt-num">03</span> {label}</p>
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">§NUM§</span> {label}</p>
       <div class="dt-features{one}">
         {items}
       </div>
@@ -275,7 +280,9 @@ def render_statusband(detail, lang, ui):
 
 
 def render_gallery(detail, base, lang, ui):
-    label = esc(ui.get("detail.gallery", "Gallery"))
+    label = esc(T(detail.get("galleryTitle", ""), lang)) or esc(ui.get("detail.gallery", "Gallery"))
+    glead = esc(T(detail.get("galleryLead", ""), lang))
+    glead_html = f'\n      <p class="dt-gallead rv">{glead}</p>' if glead else ""
     shots = detail.get("gallery") or []
     tiles = []
     real = [s for s in shots if s.get("src") and not is_placeholder(s.get("src"))]
@@ -297,7 +304,7 @@ def render_gallery(detail, base, lang, ui):
     tiles_html = "\n        ".join(tiles)
     return f"""
     <div class="dt-wrap"><section class="dt-gallery">
-      <p class="dt-sec-eyebrow rv">{label}</p>
+      <p class="dt-sec-eyebrow rv">{label}</p>{glead_html}
       <div class="{gal_class}">
         {tiles_html}
       </div>
@@ -339,6 +346,43 @@ def render_video(detail, lang, ui):
     </section></div>"""
 
 
+def render_cta(detail, lang, ui, base):
+    """Optional detail.cta {heading, body} -> invitation + link to the contact form."""
+    cta = detail.get("cta") or {}
+    heading = esc(T(cta.get("heading", ""), lang)) if isinstance(cta, dict) else ""
+    body = esc(T(cta.get("body", ""), lang)) if isinstance(cta, dict) else ""
+    if not heading and not body:
+        return ""
+    btn = esc(ui.get("detail.contactCta", "Get in touch"))
+    h = f'<h2 class="rv">{heading}</h2>' if heading else ""
+    b = f'<p class="dt-prose rv">{body}</p>' if body else ""
+    return f"""
+    <div class="dt-wrap"><section class="dt-cta">
+      {h}
+      {b}
+      <a class="dt-back dt-cta-btn rv" href="{base}index.html#contact">{btn} <i class="fa-solid fa-arrow-right"></i></a>
+    </section></div>"""
+
+
+def render_others(project, others, lang, ui):
+    """Static cross-links to the other detail pages (same language) — crawlable
+    internal links, independent of the JS-rendered home grid."""
+    items = [o for o in others if o["slug"] != project["slug"]]
+    if not items:
+        return ""
+    label = esc(ui.get("detail.otherProjects", "Other projects"))
+    links = "".join(
+        f'<li><a href="{esc(o["slug"])}.html"><b>{esc(T((o.get("detail") or {}).get("highlight", o["title"]), lang))}</b>'
+        f'<span>{esc(T((o.get("detail") or {}).get("heading", ""), lang))}</span></a></li>'
+        for o in items
+    )
+    return f"""
+      <section class="dt-others rv" aria-label="{label}">
+        <span class="dt-lab">{label}</span>
+        <ul>{links}</ul>
+      </section>"""
+
+
 def render_stack(project, ui):
     tags = project.get("tags") or []
     if not tags:
@@ -352,11 +396,11 @@ def render_stack(project, ui):
       </div>"""
 
 
-def render_page(project, lang, ui):
+def render_page(project, lang, ui, others=()):
     detail = project.get("detail", {})
     slug = project["slug"]
-    title = esc(project["title"])
-    summary = esc(T(project.get("summary", ""), lang))
+    title = esc(T(detail.get("seoTitle", ""), lang)) or esc(project["title"])
+    summary = esc(T(detail.get("seoDescription", ""), lang)) or esc(T(project.get("summary", ""), lang))
     hats = project.get("hats") or ["Web"]
     is_app = "App" in hats
     app_kind = ' data-kind="app"' if is_app else ""  # → CSS portrait (héros device + galerie)
@@ -391,7 +435,7 @@ def render_page(project, lang, ui):
         "@context": "https://schema.org",
         "@type": "CreativeWork",
         "name": project["title"],
-        "description": T(project.get("summary", ""), lang),
+        "description": T(detail.get("seoDescription", ""), lang) or T(project.get("summary", ""), lang),
         "url": self_url,
         "image": og_image,
         "inLanguage": lang,
@@ -418,8 +462,10 @@ def render_page(project, lang, ui):
     gallery = render_gallery(detail, base, lang, ui)
     video = render_video(detail, lang, ui)
     stack = render_stack(project, ui)
+    cta = render_cta(detail, lang, ui, base)
+    others_html = render_others(project, others, lang, ui)
 
-    return f"""<!DOCTYPE html>
+    page = f"""<!DOCTYPE html>
 <html lang="{lang}">
   <head>
     <meta charset="utf-8" />
@@ -512,7 +558,8 @@ def render_page(project, lang, ui):
 {statusband}
 {gallery}
 {video}
-      <div class="dt-wrap">{stack}
+{cta}
+      <div class="dt-wrap">{stack}{others_html}
         <div class="dt-end"><a class="dt-back" href="{base}index.html#projects"><i class="fa-solid fa-arrow-left"></i> {back}</a></div>
       </div>
 
@@ -540,6 +587,12 @@ def render_page(project, lang, ui):
   </body>
 </html>
 """
+    # Section numbers follow the sections actually rendered (01, 02, 03…).
+    n = 0
+    while "§NUM§" in page:
+        n += 1
+        page = page.replace("§NUM§", f"{n:02d}", 1)
+    return page
 
 
 def main():
@@ -561,10 +614,39 @@ def main():
         for lang in LANGS:
             path = os.path.join(out_dirs[lang], f"{project['slug']}.html")
             with open(path, "w", encoding="utf-8") as f:
-                f.write(render_page(project, lang, ui[lang]))
+                f.write(render_page(project, lang, ui[lang], featured))
             count += 1
         print(f"generated {project['slug']} (fr + en)")
     print(f"done {count} detail page(s) for {len(featured)} project(s)")
+    write_home_links(featured)
+
+
+HOME_START = "<!-- build:project-links -->"
+HOME_END = "<!-- /build:project-links -->"
+
+
+def write_home_links(featured):
+    """Static, crawlable links from the home page to every detail page (footer
+    column). The JS grid stays the visual entry point; display.js only swaps these
+    hrefs to the EN pages when the language toggles."""
+    path = os.path.join(ROOT, "index.html")
+    with open(path, encoding="utf-8") as f:
+        src = f.read()
+    if HOME_START not in src or HOME_END not in src:
+        print("index.html: project-links markers not found, skipped")
+        return
+    links = "\n".join(
+        f'                  <a href="projects/{esc(p["slug"])}.html" data-proj-slug="{esc(p["slug"])}">'
+        f'{esc(T((p.get("detail") or {}).get("highlight", p["title"]), "fr"))}</a>'
+        for p in featured
+    )
+    head, rest = src.split(HOME_START, 1)
+    _, tail = rest.split(HOME_END, 1)
+    new = f"{head}{HOME_START}\n{links}\n                  {HOME_END}{tail}"
+    if new != src:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+    print(f"index.html: {len(featured)} static project link(s)")
 
 
 if __name__ == "__main__":

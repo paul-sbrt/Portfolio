@@ -440,6 +440,10 @@ function displayCertifications() {
 }
 
 function displayProjects() {
+  // Static footer links (written by build_detail.py) follow the active language.
+  document.querySelectorAll("[data-proj-slug]").forEach(function (a) {
+    a.setAttribute("href", detailHref(a.getAttribute("data-proj-slug")));
+  });
   const grid = document.querySelector("#project-grid");
   if (!grid) return;
   const filtersContainer = document.querySelector("#project-filters");

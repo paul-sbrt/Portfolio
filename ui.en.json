@@ -48,5 +48,8 @@
   "footer.tagline": "Developer mobile, web, AI and Microsoft / Power Platform. I design, build and ship.",
   "footer.nav": "Navigation",
   "footer.elsewhere": "Elsewhere",
-  "footer.top": "Back to top"
+  "footer.top": "Back to top",
+  "detail.contactCta": "Get in touch",
+  "detail.otherProjects": "Other projects",
+  "footer.projects": "Projects"
 }

@@ -48,5 +48,8 @@
   "footer.tagline": "Développeur mobile, web, IA et Microsoft / Power Platform. Je conçois, je code, je déploie.",
   "footer.nav": "Navigation",
   "footer.elsewhere": "Ailleurs",
-  "footer.top": "Retour en haut"
+  "footer.top": "Retour en haut",
+  "detail.contactCta": "Me contacter",
+  "detail.otherProjects": "Autres projets",
+  "footer.projects": "Projets"
 }
