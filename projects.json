@@ -1033,8 +1033,8 @@
     "title": "MSCD Internal Contract & Quality Management Application",
     "image": "./images/power-app-removebg-preview.webp",
     "summary": {
-      "fr": "Application interne construite pendant mon passage chez Avanade pour suivre les contrats signés de bout en bout. La solution couvrait l'ensemble des process et étapes de validation nécessaires à un suivi cohérent et à une gestion de la qualité dans la durée.",
-      "en": "Internal application built during my time at Avanade to track signed contracts end-to-end. The solution covered all required processes and validation steps to ensure consistent follow-up and support long-term quality management."
+      "fr": "Application interne conçue pendant mon passage chez Avanade pour suivre les contrats signés de bout en bout, avec toutes les étapes de validation nécessaires au contrôle qualité. Projet resté en phase de développement.",
+      "en": "Internal application designed during my time at Avanade to track signed contracts end-to-end, with every validation step needed for quality control. The project stayed in the development phase."
     },
     "hats": [
       "Microsoft"
@@ -1066,39 +1066,65 @@
         "en": "Contract Management App"
       },
       "lead": {
-        "fr": "Une solution Power Apps déployée chez Avanade pour maîtriser chaque étape d'un contrat de la prise en charge au suivi qualité. Cette page rassemble les écrans partagés avec les parties prenantes pour raconter l'application, tout en gardant les données client confidentielles.",
-        "en": "A Power Apps solution deployed at Avanade to control every contract milestone from intake to quality monitoring. This page compiles the UI states shared with stakeholders to explain the app story while keeping client data confidential."
+        "fr": "Une application Power Apps conçue chez Avanade pour suivre chaque étape d'un contrat, de la prise en charge au contrôle qualité. Les captures montrent l'application telle qu'elle était en développement, sans données client.",
+        "en": "A Power Apps application designed at Avanade to follow every step of a contract, from intake to quality control. The screenshots show the app as it stood in development, with no client data."
       },
       "status": {
-        "fr": "Projet interne développé chez Avanade accès en ligne plus disponible. Présenté via des captures pour raisons de confidentialité.",
-        "en": "Internal project developed at Avanade live access no longer available. Presented through screenshots for confidentiality reasons."
+        "fr": "Projet interne Avanade resté en phase de développement : il n'a pas été mis en production. Présenté via des captures.",
+        "en": "Internal Avanade project that stayed in the development phase and was never put into production. Presented through screenshots."
       },
-      "context": {
-        "heading": {
-          "fr": "Contexte du projet",
-          "en": "Project context"
+      "why": {
+        "fr": "Un projet interne chez Avanade autour du management et du contrôle qualité des contrats signés. L'idée : suivre chaque contrat de bout en bout, avec toutes les étapes de validation nécessaires, dans un seul outil. J'ai porté le développement seul, sur un an à un an et demi, en parallèle d'autres missions. Le projet est resté en phase de développement et n'a pas été mis en production.",
+        "en": "An internal Avanade project around the management and quality control of signed contracts. The idea: follow each contract end-to-end, with every required validation step, in a single tool. I led the development on my own over a year to a year and a half, alongside other assignments. The project stayed in the development phase and was never put into production."
+      },
+      "approach": [
+        {
+          "title": {
+            "fr": "Une app qui couvre tout le process",
+            "en": "An app covering the whole process"
+          },
+          "body": {
+            "fr": "Une application Power Apps canvas qui suit le contrat de la prise en charge à la livraison, en passant par chaque étape de validation et le contrôle qualité. L'interface reprend le Microsoft Design System pour que les utilisateurs s'y retrouvent tout de suite.",
+            "en": "A Power Apps canvas app that follows the contract from intake to delivery, through every validation step and quality check. The interface mirrors the Microsoft Design System so users feel at home right away."
+          }
         },
-        "body": {
-          "fr": "MSCD orchestre des flux SharePoint, Dataverse et Power Automate pour que les équipes de livraison tracent les validations, déclenchent des alertes et mettent à jour les KPI de direction sans changer d'outil. L'interface reprend le Microsoft Design System pour la familiarité et une adoption rapide.",
-          "en": "MSCD orchestrates SharePoint, Dataverse and Power Automate flows so delivery teams can trace approvals, trigger alerts and update executive KPIs without switching tools. The canvas mirrors the Microsoft Design System for familiarity and fast adoption."
+        {
+          "title": {
+            "fr": "SharePoint, Dataverse et Power Automate",
+            "en": "SharePoint, Dataverse and Power Automate"
+          },
+          "body": {
+            "fr": "Les données s'appuient sur SharePoint et Dataverse. Des flux Power Automate tracent les validations, envoient des rappels et déclenchent des alertes, sans changer d'outil.",
+            "en": "Data lives in SharePoint and Dataverse. Power Automate flows trace approvals, send reminders and trigger alerts, without switching tools."
+          }
+        },
+        {
+          "title": {
+            "fr": "Des vues pour piloter",
+            "en": "Views to steer the work"
+          },
+          "body": {
+            "fr": "Une file d'attente qui priorise les validations avec minuteurs SLA, un pipeline par étape qui fait ressortir les goulots d'étranglement, une heatmap des retards par entité, des KPI qualité, livraison et SLA, et une vue mobile avec des actions rapides.",
+            "en": "A queue that prioritises approvals with SLA timers, a per-stage pipeline that surfaces bottlenecks, a heatmap of delays by entity, quality, delivery and SLA KPIs, and a mobile view with quick actions."
+          }
         }
-      },
+      ],
       "impact": [
         {
-          "fr": "Suivi centralisé des contrats, de la signature à la livraison",
-          "en": "Centralized contract tracking from signature to delivery"
+          "fr": "Une application complète en développement, qui couvre tout le cycle d'un contrat",
+          "en": "A complete app in development, covering the full contract lifecycle"
         },
         {
-          "fr": "Process et étapes de validation standardisés entre les équipes",
-          "en": "Standardized processes and validation steps across teams"
+          "fr": "Des étapes de validation standardisées et tracées",
+          "en": "Standardized, traceable validation steps"
         },
         {
-          "fr": "Meilleure visibilité et traçabilité pour la gestion de la qualité",
-          "en": "Improved visibility and traceability for quality management"
+          "fr": "Indicateurs qualité, livraison et SLA réunis dans un seul outil",
+          "en": "Quality, delivery and SLA indicators gathered in one tool"
         },
         {
-          "fr": "Suivi manuel réduit grâce à des workflows automatisés",
-          "en": "Reduced manual follow-up through automated workflows"
+          "fr": "Relances et alertes automatisées avec Power Automate",
+          "en": "Automated reminders and alerts with Power Automate"
         }
       ],
       "galleryTitle": {
@@ -1173,8 +1199,8 @@
           "en": "Want to see the data model?"
         },
         "body": {
-          "fr": "Je peux présenter l'approche de gouvernance, les étapes d'automatisation et les patterns UX qui ont fait de MSCD un outil interne fiable.",
-          "en": "I can walk you through the governance approach, automation steps and UX patterns that made MSCD a reliable internal tool."
+          "fr": "Je peux présenter le modèle de données, les automatisations et les choix UX de MSCD.",
+          "en": "I can walk you through the data model, automations and UX choices behind MSCD."
         }
       },
       "seoTitle": {
@@ -1182,8 +1208,8 @@
         "en": "MSCD: Power Apps Contract Management App"
       },
       "seoDescription": {
-        "fr": "Application Power Apps conçue chez Avanade pour suivre les contrats de la signature au suivi qualité : validations, alertes Power Automate, SharePoint et Dataverse.",
-        "en": "Power Apps application built at Avanade to track contracts from signature to quality follow-up: approval steps, Power Automate alerts, SharePoint and Dataverse."
+        "fr": "Application Power Apps conçue chez Avanade pour suivre les contrats de la signature au contrôle qualité : validations, alertes Power Automate, SharePoint et Dataverse.",
+        "en": "Power Apps application designed at Avanade to track contracts from signature to quality control: approval steps, Power Automate alerts, SharePoint and Dataverse."
       }
     },
     "brand": "#f7c948",
