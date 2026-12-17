@@ -1204,7 +1204,9 @@
     "tags": [
       "Power BI",
       "Power Query",
-      "DAX"
+      "DAX",
+      "Power Automate",
+      "SharePoint"
     ],
     "type": {
       "fr": "Tableau de bord",
@@ -1234,28 +1236,58 @@
         "fr": "Projet interne développé chez Avanade accès en ligne plus disponible.",
         "en": "Internal project developed at Avanade live access no longer available"
       },
-      "context": {
-        "heading": {
-          "fr": "Contexte du projet",
-          "en": "Project context"
-        },
-        "body": {
-          "fr": "Le rapport combine Power BI, Power Query et des mesures DAX pour exposer les KPI dans un rendu Microsoft moderne. Il consolide les pipelines et les données de formation pour que les managers puissent agir avant les échéances.",
-          "en": "The report blends Power BI, Power Query and DAX measures to expose KPIs in a modern Microsoft look-and-feel. It consolidates pipelines and training data so managers can act before deadlines."
-        }
+      "why": {
+        "fr": "Chez Avanade, des équipes offshore devaient être certifiées pour pouvoir intervenir chez SUEZ. Entre 200 et 300 personnes étaient concernées, et rien n'existait pour suivre leur avancement : pas de tracker, pas de vue d'ensemble pour les managers. On a monté le projet à deux, en trois mois environ.",
+        "en": "At Avanade, offshore teams had to get certified before they could work on the SUEZ account. Between 200 and 300 people were involved, and nothing existed to track their progress: no tracker, no overview for managers. We built the project as a team of two, in about three months."
       },
+      "approach": [
+        {
+          "title": {
+            "fr": "Un tracker Excel sur SharePoint",
+            "en": "An Excel tracker on SharePoint"
+          },
+          "body": {
+            "fr": "Point de départ : un tracker Excel qui recense les participants, leurs périmètres et leurs certifications, stocké dans SharePoint pour servir de source unique.",
+            "en": "Starting point: an Excel tracker listing participants, their scope and their certifications, stored in SharePoint as the single source of truth."
+          }
+        },
+        {
+          "title": {
+            "fr": "Un rapport Power BI construit de A à Z",
+            "en": "A Power BI report built from scratch"
+          },
+          "body": {
+            "fr": "J'ai créé tout le rapport : préparation des données avec Power Query, mesures DAX, plusieurs KPI, graphiques et tableaux. On y trouve une synthèse pour la direction, le détail par équipe, des cartes de statut par certification et une vue mobile.",
+            "en": "I built the whole report: data preparation in Power Query, DAX measures, several KPIs, charts and tables. It includes an executive summary, a per-team breakdown, status cards per certification and a mobile view."
+          }
+        },
+        {
+          "title": {
+            "fr": "Une actualisation automatique",
+            "en": "Automatic refresh"
+          },
+          "body": {
+            "fr": "Un flux Power Automate, sans connecteur premium, relance l'actualisation du rapport environ 4 à 5 fois par jour. Les chiffres restent à jour sans action manuelle.",
+            "en": "A Power Automate flow, with no premium connector, triggers the report refresh about 4 to 5 times a day, so the numbers stay current with no manual step."
+          }
+        }
+      ],
       "impact": [
         {
-          "fr": "Suivi centralisé de l'avancement des certifications pour plusieurs équipes",
-          "en": "Centralized certification progress tracking for multiple teams"
+          "fr": "Un suivi qui a permis aux équipes offshore d'Avanade de se certifier pour intervenir chez SUEZ",
+          "en": "Tracking that helped Avanade's offshore teams get certified to work on the SUEZ account"
+        },
+        {
+          "fr": "Avancement de 200 à 300 personnes centralisé dans un seul dashboard",
+          "en": "Progress of 200 to 300 people centralized in a single dashboard"
         },
         {
           "fr": "Meilleure visibilité pour les managers, avec des KPI clairs et des vues détaillées (drill-down)",
           "en": "Improved visibility for managers with clear KPIs and drill-down views"
         },
         {
-          "fr": "Reporting manuel réduit en consolidant les données dans un seul dashboard",
-          "en": "Reduced manual reporting by consolidating data into a single dashboard"
+          "fr": "Données actualisées automatiquement plusieurs fois par jour",
+          "en": "Data refreshed automatically several times a day"
         }
       ],
       "galleryTitle": {
@@ -1315,8 +1347,8 @@
         "en": "SUEZ Power BI Certification Dashboard"
       },
       "seoDescription": {
-        "fr": "Tableau de bord Power BI conçu chez Avanade pour SUEZ : suivi des certifications Power Platform par équipe, KPI, vues détaillées et vue mobile. Power Query et DAX.",
-        "en": "Power BI dashboard built at Avanade for SUEZ to track Power Platform certifications across teams, with clear KPIs, drill-down views and a mobile layout. Power Query and DAX."
+        "fr": "Dashboard Power BI conçu chez Avanade pour SUEZ : suivi des certifications de 200 à 300 personnes, KPI, données SharePoint et actualisation via Power Automate.",
+        "en": "Power BI dashboard built at Avanade for SUEZ to track certifications for 200 to 300 people, with KPIs, SharePoint data and Power Automate refresh."
       }
     },
     "brand": "#f7c948",

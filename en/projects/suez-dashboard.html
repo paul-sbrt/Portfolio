@@ -13,20 +13,20 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SUEZ Power BI Certification Dashboard · Paul Sabourault</title>
-    <meta name="description" content="Power BI dashboard built at Avanade for SUEZ to track Power Platform certifications across teams, with clear KPIs, drill-down views and a mobile layout. Power Query and DAX." />
+    <meta name="description" content="Power BI dashboard built at Avanade for SUEZ to track certifications for 200 to 300 people, with KPIs, SharePoint data and Power Automate refresh." />
     <link rel="canonical" href="https://portfolio-sbrt.com/en/projects/suez-dashboard.html" />
     <link rel="alternate" hreflang="fr" href="https://portfolio-sbrt.com/projects/suez-dashboard.html" />
     <link rel="alternate" hreflang="en" href="https://portfolio-sbrt.com/en/projects/suez-dashboard.html" />
     <link rel="alternate" hreflang="x-default" href="https://portfolio-sbrt.com/projects/suez-dashboard.html" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="SUEZ Power BI Certification Dashboard · Paul Sabourault" />
-    <meta property="og:description" content="Power BI dashboard built at Avanade for SUEZ to track Power Platform certifications across teams, with clear KPIs, drill-down views and a mobile layout. Power Query and DAX." />
+    <meta property="og:description" content="Power BI dashboard built at Avanade for SUEZ to track certifications for 200 to 300 people, with KPIs, SharePoint data and Power Automate refresh." />
     <meta property="og:url" content="https://portfolio-sbrt.com/en/projects/suez-dashboard.html" />
     <meta property="og:image" content="https://portfolio-sbrt.com/images/powerbi.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://portfolio-sbrt.com/images/powerbi.webp" />
     <meta name="author" content="Paul Sabourault" />
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "SUEZ Power BI Certification Progress Dashboard", "description": "Power BI dashboard built at Avanade for SUEZ to track Power Platform certifications across teams, with clear KPIs, drill-down views and a mobile layout. Power Query and DAX.", "url": "https://portfolio-sbrt.com/en/projects/suez-dashboard.html", "image": "https://portfolio-sbrt.com/images/powerbi.webp", "inLanguage": "en", "author": {"@type": "Person", "name": "Paul Sabourault", "url": "https://portfolio-sbrt.com/"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "SUEZ Power BI Certification Progress Dashboard", "description": "Power BI dashboard built at Avanade for SUEZ to track certifications for 200 to 300 people, with KPIs, SharePoint data and Power Automate refresh.", "url": "https://portfolio-sbrt.com/en/projects/suez-dashboard.html", "image": "https://portfolio-sbrt.com/images/powerbi.webp", "inLanguage": "en", "author": {"@type": "Person", "name": "Paul Sabourault", "url": "https://portfolio-sbrt.com/"}}</script>
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -103,18 +103,27 @@
     </section>
 
     <div class="dt-wrap"><section class="dt-why">
-      <p class="dt-sec-eyebrow rv"><span class="dt-num">01</span> Project context</p>
-      <p class="dt-prose dt-txt rv">The report blends Power BI, Power Query and DAX measures to expose KPIs in a modern Microsoft look-and-feel. It consolidates pipelines and training data so managers can act before deadlines.</p>
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">01</span> Why</p>
+      <p class="dt-prose dt-txt rv">At Avanade, offshore teams had to get certified before they could work on the SUEZ account. Between 200 and 300 people were involved, and nothing existed to track their progress: no tracker, no overview for managers. We built the project as a team of two, in about three months.</p>
       
     </section></div>
 
+    <div class="dt-wrap"><section class="dt-how dt-how--solo">
+      <div>
+        <p class="dt-sec-eyebrow rv"><span class="dt-num">02</span> The approach</p>
+        <div class="dt-choice rv"><h3><span>a.</span>An Excel tracker on SharePoint</h3><p>Starting point: an Excel tracker listing participants, their scope and their certifications, stored in SharePoint as the single source of truth.</p></div>
+        <div class="dt-choice rv"><h3><span>b.</span>A Power BI report built from scratch</h3><p>I built the whole report: data preparation in Power Query, DAX measures, several KPIs, charts and tables. It includes an executive summary, a per-team breakdown, status cards per certification and a mobile view.</p></div>
+        <div class="dt-choice rv"><h3><span>c.</span>Automatic refresh</h3><p>A Power Automate flow, with no premium connector, triggers the report refresh about 4 to 5 times a day, so the numbers stay current with no manual step.</p></div>
+      </div>
+    </section></div>
 
     <div class="dt-wrap"><section class="dt-result">
-      <p class="dt-sec-eyebrow rv"><span class="dt-num">02</span> The result</p>
+      <p class="dt-sec-eyebrow rv"><span class="dt-num">03</span> The result</p>
       <div class="dt-features">
-        <div class="dt-feat rv"><b>Centralized certification progress tracking for multiple teams</b></div>
+        <div class="dt-feat rv"><b>Tracking that helped Avanade&#x27;s offshore teams get certified to work on the SUEZ account</b></div>
+        <div class="dt-feat rv"><b>Progress of 200 to 300 people centralized in a single dashboard</b></div>
         <div class="dt-feat rv"><b>Improved visibility for managers with clear KPIs and drill-down views</b></div>
-        <div class="dt-feat rv"><b>Reduced manual reporting by consolidating data into a single dashboard</b></div>
+        <div class="dt-feat rv"><b>Data refreshed automatically several times a day</b></div>
       </div>
     </section></div>
 
@@ -142,7 +151,7 @@
       <div class="dt-wrap">
       <div class="dt-stack rv">
         <span class="dt-lab">Built with</span>
-        <div class="dt-chips"><span class="dt-chip">Power BI</span><span class="dt-chip">Power Query</span><span class="dt-chip">DAX</span></div>
+        <div class="dt-chips"><span class="dt-chip">Power BI</span><span class="dt-chip">Power Query</span><span class="dt-chip">DAX</span><span class="dt-chip">Power Automate</span><span class="dt-chip">SharePoint</span></div>
       </div>
       <section class="dt-others rv" aria-label="Other projects">
         <span class="dt-lab">Other projects</span>
